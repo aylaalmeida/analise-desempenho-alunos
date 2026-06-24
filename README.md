@@ -54,7 +54,7 @@ Praticar conceitos de análise de dados utilizando SQL, incluindo:
 ---
 
 ## Próximos passos
-- Criar dashboard no Power BI
+- Evoluir dashboard no Power BI
 - Expandir o dataset com mais variáveis
 - Aplicar análises mais avançadas
 
